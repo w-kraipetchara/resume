@@ -5,13 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Withawin Kraipetchara — Resume</title>
 <style>
-  
-
   * { margin: 0; padding: 0; box-sizing: border-box; }
 
   body {
     font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-    font-size: 10.2pt;
+    font-size: 8pt;
     color: #1a1a1a;
     background: #fff;
     line-height: 1.482;
@@ -23,7 +21,6 @@
     padding: 26px 44px;
   }
 
-  /* Header */
   .header {
     border-bottom: 2.5px solid #1a1a1a;
     padding-bottom: 12px;
@@ -33,15 +30,12 @@
   .header h1 {
     font-size: 21pt;
     font-weight: 600;
-    letter-spacing: -0.3px;
-    color: #1a1a1a;
   }
 
   .header .subtitle {
     font-size: 9.2pt;
-    font-weight: 400;
     color: #555;
-    letter-spacing: 1.8px;
+    letter-spacing: 1.5px;
     text-transform: uppercase;
     margin-top: 3px;
   }
@@ -52,7 +46,6 @@
     gap: 6px 20px;
     margin-top: 8px;
     font-size: 9.2pt;
-    color: #444;
   }
 
   .contact-row a {
@@ -66,15 +59,14 @@
     color: #bbb;
   }
 
-  .contact-row span:first-child::before { content: ''; margin: 0; }
+  .contact-row span:first-child::before { content: ''; }
 
-  /* Sections */
   section { margin-bottom: 11px; }
 
   .section-title {
     font-size: 7.5pt;
     font-weight: 600;
-    letter-spacing: 2.2px;
+    letter-spacing: 2px;
     text-transform: uppercase;
     color: #0062ff;
     border-bottom: 0.75px solid #d0d0d0;
@@ -82,34 +74,26 @@
     margin-bottom: 11px;
   }
 
-  /* Experience entries */
   .entry { margin-bottom: 8px; }
 
   .entry-header {
     display: flex;
     justify-content: space-between;
-    align-items: baseline;
-    margin-bottom: 1px;
   }
 
   .entry-title {
-    font-size: 10.2pt;
     font-weight: 600;
-    color: #1a1a1a;
   }
 
   .entry-date {
     font-size: 8.4pt;
     color: #777;
-    font-family: 'Courier New', monospace;
-    white-space: nowrap;
   }
 
   .entry-org {
     font-size: 9.2pt;
     color: #444;
     margin-bottom: 3px;
-    font-weight: 400;
   }
 
   .entry ul {
@@ -121,9 +105,6 @@
     position: relative;
     padding-left: 12px;
     margin-bottom: 3px;
-    font-size: 9.2pt;
-    color: #2a2a2a;
-    line-height: 1.4825;
   }
 
   .entry ul li::before {
@@ -131,35 +112,8 @@
     position: absolute;
     left: -2px;
     color: #bbb;
-    font-size: 9.2pt;
   }
 
-  /* Education */
-  .edu-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-  }
-
-  .edu-degree {
-    font-size: 10.2pt;
-    font-weight: 600;
-  }
-
-  .edu-school {
-    font-size: 9.2pt;
-    color: #444;
-    margin: 2px 0;
-  }
-
-  .edu-courses {
-    font-size: 8.4pt;
-    color: #666;
-    margin-top: 3px;
-    line-height: 1.482;
-  }
-
-  /* Skills */
   .skills-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -169,197 +123,133 @@
   .skill-row {
     display: flex;
     gap: 8px;
-    align-items: baseline;
-    font-size: 9.2pt;
   }
 
   .skill-label {
     color: #888;
-    font-size: 8.4pt;
     min-width: 100px;
-    flex-shrink: 0;
   }
 
-  .skill-value {
-    color: #1a1a1a;
-  }
-
-  /* Publication */
   .pub-entry {
     font-size: 9.2pt;
-    color: #2a2a2a;
-    margin-bottom: 6px;
-    line-height: 1.4825;
   }
 
-  .pub-entry a {
-    color: #0062ff;
-    text-decoration: none;
-    font-family: 'Courier New', monospace;
-    font-size: 8.4pt;
-  }
-
-  /* IBM callout tag */
-  .ibm-tag {
-    display: inline-block;
-    background: #e8f1ff;
-    color: #0043c6;
-    font-size: 7.5pt;
-    font-weight: 500;
-    letter-spacing: 0.5px;
-    padding: 1px 6px;
-    border-radius: 2px;
-    vertical-align: middle;
-    margin-left: 6px;
-  }
-
-  @media print {
-    body { font-size: 10pt; }
-    .page { padding: 30px 40px; }
-    a { color: #1a1a1a !important; }
-    .ibm-tag { background: #eee; color: #333; }
-  }
 </style>
 </head>
 <body>
 <div class="page">
 
-  <!-- HEADER -->
-  <div class="header">
-    <h1>Withawin Kraipetchara</h1>
-    <div class="subtitle">AI Engineering · Data Analytics · Technology Consulting</div>
-    <div class="contact-row">
-      <span>Bangkok, Thailand</span>
-      <span>+66 97 043 6675</span>
-      <span><a href="mailto:6538191221@student.chula.ac.th">6538191221@student.chula.ac.th</a></span>
-      <span><a href="https://github.com/pepepepepordu">github.com/pepepepepordu</a></span>
+<div class="header">
+  <h1>Withawin Kraipetchara</h1>
+  <div class="subtitle">Business Analysis · Digital Solutions · Data Analytics</div>
+  <div class="contact-row">
+    <span>Bangkok, Thailand</span>
+    <span>+66 97 043 6675</span>
+    <span><a href="mailto:6538191221@student.chula.ac.th">6538191221@student.chula.ac.th</a></span>
+    <span><a href="https://github.com/w-kraipetchara">github.com/w-kraipetchara</a></span>
+  </div>
+</div>
+
+<section>
+  <div class="section-title">Profile</div>
+  <p>
+Final-year Robotics & AI Engineering student at Chulalongkorn University with experience in business analysis, system optimization, and data-driven solution development. Proven ability to analyze user behavior, improve operational processes, and collaborate with cross-functional teams to deliver actionable business and technology solutions. Strong analytical, problem-solving, and stakeholder communication skills with interest in digital transformation and business consulting.
+  </p>
+</section>
+
+<section>
+  <div class="section-title">Experience</div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-title">AI / Data Scientist Intern</div>
+      <div class="entry-date">Jun 2025 – Aug 2025</div>
     </div>
+    <div class="entry-org">True Corporation — Bangkok, Thailand</div>
+    <ul>
+      <li>Analyzed large-scale customer interaction data to identify performance gaps in chatbot and voicebot systems, contributing to improved intent classification accuracy.</li>
+      <li>Analyzed user behavior and evaluated system improvement initiatives using KPI-driven metrics to support business and operational optimization.</li>
+      <li>Proposed and designed an omni-channel customer flow framework that was adopted to improve user journey consistency across platforms.</li>
+      <li>Collaborated with product, engineering, and business teams to translate business requirements and analytical findings into actionable system improvements.</li>
+      <li>Developed structured reports and performance tracking to support stakeholder decision-making in high-volume environments.</li>
+    </ul>
   </div>
 
-  <!-- SUMMARY -->
-  <section>
-    <div class="section-title">Profile</div>
-    <p style="font-size:9.5pt; color:#2a2a2a; line-height:1.65;">
-      Final-year Robotics & AI Engineering student at Chulalongkorn University with hands-on experience building and optimizing conversational AI systems, NLP pipelines, and automation tools at scale. Published researcher with two internships translating technical work into measurable business outcomes. Seeking to combine deep AI/Cloud expertise with client-facing impact in a consultative technology sales role.
-    </p>
-  </section>
-
-  <!-- INTERNSHIP EXPERIENCE -->
-  <section>
-    <div class="section-title">Experience</div>
-
-    <div class="entry">
-      <div class="entry-header">
-        <div class="entry-title">AI / Data Scientist Intern <span class="ibm-tag">AI &amp; Data</span></div>
-        <div class="entry-date">Jun 2025 – Aug 2025</div>
-      </div>
-      <div class="entry-org">True Corporation — Bangkok, Thailand</div>
-      <ul>
-        <li>Analysed large-scale user interaction data to identify intent classification gaps in production chatbot and voicebot systems, translating findings into actionable model improvements that enhanced customer experience across millions of touchpoints.</li>
-        <li>Optimised omni-channel intent flows by conducting structured data analysis and presenting recommendations to cross-functional teams — practising the core consulting loop of diagnose, recommend, and implement.</li>
-        <li>Collaborated with data and engineering stakeholders to design high-quality ML pipeline inputs, ensuring scalable and reliable AI solutions aligned with business objectives.</li>
-        <li>Communicated complex technical findings clearly to non-technical stakeholders, bridging data science insights with business decision-making.</li>
-      </ul>
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-title">Software Engineering Intern — Automation</div>
+      <div class="entry-date">Jul 2024 – Aug 2024</div>
     </div>
+    <div class="entry-org">Cybertron Ltd. — Bangkok, Thailand</div>
+    <ul>
+      <li>Designed and deployed an automation tool converting Excel datasets into PowerPoint reports, reducing processing time from weeks to seconds.</li>
+      <li>Processed and structured datasets to support automated workflows and improve reporting efficiency.</li>
+      <li>Conducted workflow and system analysis to identify inefficiencies and support technical solution design and decision-making.</li>
+    </ul>
+  </div>
+</section>
 
-    <div class="entry">
-      <div class="entry-header">
-        <div class="entry-title">Software Engineering Intern — Automation &amp; Security <span class="ibm-tag">Automation</span></div>
-        <div class="entry-date">Jul 2024 – Aug 2024</div>
-      </div>
-      <div class="entry-org">Cybertron Ltd. — Bangkok, Thailand</div>
-      <ul>
-        <li>Designed and deployed an automation tool converting Excel datasets into PowerPoint reports, reducing processing time from weeks to seconds — demonstrating ability to identify inefficiencies and deliver technology-driven solutions with measurable impact.</li>
-        <li>Conducted malware and vulnerability analysis to assess system risk, producing structured findings reports for senior engineers.</li>
-        <li>Developed clear technical documentation and presentations to communicate complex security findings to stakeholders across seniority levels.</li>
-      </ul>
-    </div>
-  </section>
+<section>
+  <div class="section-title">Projects</div>
 
-  <!-- SPECIAL PROJECTS -->
-  <section>
-    <div class="section-title">Projects</div>
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-title">Stock Price Prediction — LSTM & CNN</div>
+      <div class="entry-date">2025</div>
+    </div>
+    <ul>
+      <li>Developed deep learning models (LSTM, CNN) for time-series forecasting, applying data preprocessing, feature engineering, and model optimization.</li>
+      <li>Compared model performance and evaluated results using quantitative metrics to assess predictive accuracy and reliability.</li>
+    </ul>
+  </div>
 
-    <div class="entry">
-      <div class="entry-header">
-        <div class="entry-title">Architecting Large Action Models for Human-in-the-Loop Intelligent Robots</div>
-        <div class="entry-date">2025 – 2026</div>
-      </div>
-      <div class="entry-org">Research Project · Published in Discover Robotics, Springer Nature</div>
-      <ul>
-        <li>Designed hybrid AI systems integrating computer vision, multimodal perception, and symbolic reasoning, demonstrating ability to architect end-to-end technical solutions to complex real-world problems.</li>
-        <li>Developed and evaluated competing system architectures (neural vs. neuro-symbolic), applying structured analytical thinking to identify optimal approaches — mirroring the consulting process of options analysis and recommendation.</li>
-        <li>Published peer-reviewed findings in Discover Robotics (Springer Nature), demonstrating research rigour and ability to communicate complex ideas to expert audiences.</li>
-      </ul>
-    </div>
+</section>
 
-    <div class="entry">
-      <div class="entry-header">
-        <div class="entry-title">Stock Price Prediction — LSTM &amp; CNN (GOOGL)</div>
-        <div class="entry-date">2025</div>
-      </div>
-      <ul>
-        <li>Built and deployed deep learning models (LSTM, CNN) for financial time-series forecasting, applying data preprocessing, feature extraction, and model evaluation to a real-world business problem.</li>
-        <li>Benchmarked model outputs against historical market data, interpreting results to assess reliability and inform analytical conclusions — practising data-driven storytelling central to consulting deliverables.</li>
-      </ul>
-    </div>
-  </section>
+<section>
+  <div class="section-title">Education</div>
+  <div class="entry-header">
+    <div class="entry-title">B.Eng. Robotics & AI Engineering — Chulalongkorn University</div>
+    <div class="entry-date">Expected 2026</div>
+  </div>
+</section>
 
-  <!-- EDUCATION -->
-  <section>
-    <div class="section-title">Education</div>
-    <div class="edu-header">
-      <div>
-        <div class="edu-degree">B.Eng. Robotics &amp; AI Engineering</div>
-        <div class="edu-school">Chulalongkorn University — International School of Engineering (ISE)</div>
-      </div>
-      <div class="entry-date">Expected 2026</div>
-    </div>
-    <div class="edu-courses">
-      Relevant coursework: Artificial Intelligence · Machine Learning &amp; Deep Learning · Database &amp; Simulation ·
-      Data Structures &amp; Algorithms · Digital Image Processing · Probability &amp; Statistics · Computer Programming · Communicative English
-    </div>
-  </section>
+<section>
+  <div class="section-title">Skills</div>
+  <div class="skills-grid">
+  <div class="skill-row">
+    <span class="skill-label">Technical</span>
+    <span>Python, SQL, Excel (Advanced), REST API (Basic), PowerPoint</span>
+  </div>
 
-  <!-- SKILLS -->
-  <section>
-    <div class="section-title">Skills</div>
-    <div class="skills-grid">
-      <div class="skill-row">
-        <span class="skill-label">Programming</span>
-        <span class="skill-value">Python, SQL, Java, C</span>
-      </div>
-      <div class="skill-row">
-        <span class="skill-label">AI / ML</span>
-        <span class="skill-value">Deep Learning, NLP, Computer Vision</span>
-      </div>
-      <div class="skill-row">
-        <span class="skill-label">Frameworks</span>
-        <span class="skill-value">TensorFlow, OpenCV, ROS2, Docker, PostgreSQL, Git</span>
-      </div>
-      <div class="skill-row">
-        <span class="skill-label">Focus Areas</span>
-        <span class="skill-value">Cloud, Data & AI, Automation, Security</span>
-      </div>
-      <div class="skill-row">
-        <span class="skill-label">Languages</span>
-        <span class="skill-value">English — IELTS 7.0 (2022) · Thai — Native</span>
-      </div>
-      <div class="skill-row">
-        <span class="skill-label">Soft Skills</span>
-        <span class="skill-value">Consultative communication, stakeholder presentation, cross-functional collaboration</span>
-      </div>
-    </div>
-  </section>
+  <div class="skill-row">
+    <span class="skill-label">Business</span>
+    <span>Business Analysis, Process Optimization, Stakeholder Communication</span>
+  </div>
 
-  <!-- PUBLICATION -->
-  <section>
-    <div class="section-title">Publications</div>
-    <div class="pub-entry">
-      <strong>Architecting Large Action Models for Human-in-the-Loop Intelligent Robots</strong> — Discover Robotics, Springer Nature, 2026.<br>
-      <a href="https://rdcu.be/fb6R8">rdcu.be/fb6R8</a>
-    </div>
-  </section>
+  <div class="skill-row">
+    <span class="skill-label">Analytics</span>
+    <span>Data Analysis, KPI Analysis, Statistical Thinking, A/B Testing</span>
+  </div>
+
+  <div class="skill-row">
+    <span class="skill-label">Focus</span>
+    <span>System Analysis, Digital Solutions, Experimentation, Machine Learning</span>
+  </div>
+
+  <div class="skill-row">
+    <span class="skill-label">Languages</span>
+    <span>English (IELTS 7.0), Thai (Native)</span>
+  </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">Publications</div>
+  <div class="pub-entry">
+    Architecting Large Action Models for Human-in-the-Loop Intelligent Robots — Discover Robotics, 2026
+    <a href="https://rdcu.be/fb6R8">rdcu.be/fb6R8</a>
+  </div>
+</section>
 
 </div>
 </body>
